@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:7dd3fc&height=250&section=header&text=Arnav%20Rai&fontSize=55&fontAlignY=35&animation=twinkling&fontColor=0b1120&desc=CS%20(Data%20Science)%20Undergraduate%20%7C%20AI%2FML%20%26%20Agentic%20Systems&descAlignY=58&descSize=18&descColor=0b1120" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:7dd3fc&height=250&section=header&text=Arnav%20Rai&fontSize=55&fontAlignY=35&animation=twinkling&fontColor=0b1120&desc=CS%20(Data%20Science)%20Undergraduate%20%7C%20AI%2FML%20and%20Agentic%20Systems&descAlignY=58&descSize=18&descColor=0b1120" width="100%"/>
 
 <a href="https://github.com/Arnav7r">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Building+Agentic+RAG+%26+LLM+Applications;Computer+Vision+%26+Multi-Drone+AI+Systems;Deep+Learning+%7C+PyTorch+%7C+TensorFlow+%7C+LangGraph;Open+to+AI%2FML+%26+Full-Stack+Opportunities" alt="Typing SVG" />
