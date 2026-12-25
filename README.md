@@ -28,8 +28,15 @@ const arnavRai = {
     aiAndMl: ["Agentic RAG", "LangGraph", "LangChain", "Computer Vision", "LLMs", "Deep Learning"],
     frameworks: ["PyTorch", "TensorFlow", "FastAPI", "React 18", "Streamlit", "OpenCV", "Express.js", "Node.js"],
     databases: ["ChromaDB", "MySQL", "MongoDB", "SQLite (WAL + FTS5)"],
-    devOpsAndTools: ["Docker", "Nginx", "Git", "GitHub Actions", "WSL2", "VS Code", "Power BI"],
+    tools: ["Docker", "Nginx", "Git", "GitHub Actions", "WSL2", "VS Code", "Jupyter Notebook", "Power BI"],
   },
+
+  launchedProjects: [
+    "Agentic RAG Python Coding Mentor — LangGraph, FastAPI, React (Monaco), Docker & Nginx",
+    "FlytBase Drone Security Analyst — Multi-drone OpenCV + LangChain monitoring platform",
+    "German Traffic Sign Recognition System — 97.28% test accuracy custom PyTorch CNN",
+    "LGTC Financial Contagion Framework — Dynamic signed graph research paper (NIFTY 50)",
+  ],
 
   certifications: [
     "Coding Interview Preparation — Meta (2025)",
