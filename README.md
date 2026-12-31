@@ -34,8 +34,8 @@ const arnavRai = {
   launchedProjects: [
     "Agentic RAG Python Coding Mentor — LangGraph, FastAPI, React (Monaco), Docker & Nginx",
     "FlytBase Drone Security Analyst — Multi-drone OpenCV + LangChain monitoring platform",
-    "German Traffic Sign Recognition System — 97.28% test accuracy custom PyTorch CNN",
-    "LGTC Financial Contagion Framework — Dynamic signed graph research paper (NIFTY 50)",
+    "German Traffic Sign Recognition System — 97.28% test accuracy custom PyTorch CNN"
+    
   ],
 
   certifications: [
